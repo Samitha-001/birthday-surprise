@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 1: Envelope (first thing she sees)      -->
+  <!-- ============================================= -->
+  <section id="screen-envelope" class="screen active">
+    <div class="envelope" id="envelope">
+      <div class="envelope-flap"></div>
+      <div class="envelope-body"></div>
+      <div class="envelope-heart">❤️</div>
+    </div>
+    <p class="hint">Tap the envelope</p>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 2: Birthday greeting + candles          -->
+  <!-- ============================================= -->
+  <section id="screen-greeting" class="screen">
+    <h1>Happy Birthday!</h1>
+    <div class="cake">
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="cake-top"></div>
+      <div class="cake-middle"></div>
+      <div class="cake-bottom"></div>
+    </div>
+    <p class="hint">Tap the cake to blow out the candles</p>
+    <div id="confetti-container"></div>
+    <button class="next-btn" id="to-gallery">Continue →</button>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 3: Photo gallery                        -->
+  <!-- Replace the src="" paths below with your own   -->
+  <!-- photos. Keep the same file names, or change     -->
+  <!-- both the file name here and in assets/photos/. -->
+  <!-- ============================================= -->
+  <section id="screen-gallery" class="screen">
+    <h2>Our Little World</h2>
+    <div class="gallery">
+      <img src="assets/photos/photo1.jpg" alt="Memory 1">
+      <img src="assets/photos/photo2.jpg" alt="Memory 2">
+      <img src="assets/photos/photo3.jpg" alt="Memory 3">
+      <img src="assets/photos/photo4.jpg" alt="Memory 4">
+      <img src="assets/photos/photo5.jpg" alt="Memory 5">
+      <img src="assets/photos/photo6.jpg" alt="Memory 6">
+    </div>
+    <button class="next-btn" id="to-letter">Continue →</button>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 4: Letter with typing animation         -->
+  <!-- Edit the text inside #letter-text in script.js -->
+  <!-- ============================================= -->
+  <section id="screen-letter" class="screen">
+    <h2>A Little Letter</h2>
+    <div class="letter-paper">
+      <p id="letter-text"></p>
+    </div>
+    <button class="next-btn" id="to-gift">Continue →</button>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SCREEN 5: Final gift box reveal                -->
+  <!-- Edit the final message in script.js            -->
+  <!-- ============================================= -->
+  <section id="screen-gift" class="screen">
+    <h2>One Last Thing</h2>
+    <div class="gift-box" id="gift-box">
+      <div class="gift-lid"></div>
+      <div class="gift-base"></div>
+      <div class="gift-ribbon-v"></div>
+      <div class="gift-ribbon-h"></div>
+    </div>
+    <p class="hint">Tap the gift</p>
+    <div id="final-message" class="final-message"></div>
+  </section>
+
+  <!-- Background music: put an mp3 at assets/music/birthday-song.mp3 -->
+  <audio id="bg-music" loop src="assets/music/birthday-song.mp3"></audio>
+  <button id="music-toggle" class="music-btn">🔈</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
